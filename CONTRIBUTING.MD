@@ -56,6 +56,6 @@ To start developing locally, you should generally follow these steps:
 ---
 
 ## 📝 Code of Conduct
-Please note that this project is governed by our **Code of Conduct**. By participating, you are expected to uphold this code. Please report unacceptable behavior to [INSERT CONTACT EMAIL HERE].
+Please note that this project is governed by our **Code of Conduct**. By participating, you are expected to uphold this code. Please report unacceptable behavior to info@sagebrushgeo.com.
 
 *Thank you for helping us build better tools for geophysics!*
